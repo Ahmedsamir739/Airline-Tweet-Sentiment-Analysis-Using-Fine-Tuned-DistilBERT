@@ -55,9 +55,10 @@ Airlines receive thousands of tweets daily. Manually tracking customer sentiment
 ```
 .
 ├── Twitter_Sentiment_DistilBERT.ipynb     # main notebook (data → train → evaluate)
-├── report.docx                            # full project report
-├── presentation.pptx                      # slide deck
-└── README.md
+├── Report.docx                            # full project report
+├── confusion_matrix.png                   # confusion-matrix evaluation plot
+├── requirements.txt                       # Python dependencies
+└── README.md                              # project overview (this file)
 ```
 
 ## How to Run
