@@ -24,6 +24,8 @@ Fine-tuning **DistilBERT** to classify US-airline tweets into **negative / neutr
 
 The model is strongest on negative tweets (the majority class) and, as expected, finds neutral tweets and sarcasm the hardest — both well-known challenges in sentiment analysis.
 
+![Confusion Matrix](confusion_matrix.png)
+
 ---
 
 ## Overview
